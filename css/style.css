@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap");
+
+body {
+    margin: 0;
+    background: #222;
+    font-family: "Lato", Arial, sans-serif;
+    color: #222;
+}
+
+.sivu {
+    max-width: 500px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 20px 45px;
+    background: #eee;
+}
+
+nav a {
+    color: #6a3fa0;
+    margin-right: 4px;
+}
+
+h1 {
+    font-size: 2em;
+    margin: 15px 0 20px;
+    border-bottom: 2px solid #333;
+}
+
+button {
+    font-size: 0.9em;
+    padding: 3px 6px;
+    cursor: pointer;
+}
+
+input[type="text"] {
+    width: 160px;
+    padding: 3px;
+}
+
+ol {
+    margin: 15px 0;
+}
+
+li {
+    margin: 4px 0;
+}
+
+.takaisin {
+    color: #0000ee;
+    font-size: 1.1em;
+}
